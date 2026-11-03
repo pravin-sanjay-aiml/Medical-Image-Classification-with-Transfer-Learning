@@ -175,4 +175,3 @@ For the complete training and evaluation, set `FAST = False`.
 - Model export and prediction result generation.
 
 
-⭐ If you find this project useful, consider giving the repository a star!
